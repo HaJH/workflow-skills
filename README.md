@@ -1,11 +1,12 @@
 # Workflow Skills
 
-Set up a local PM-Dev-Reviewer development workflow for a project: CLAUDE.md, workflow doc, commands, and selectable modules (autonomous review loop, commit rhythm, board, hooks, comment audit, design review, instruction doc review).
+Set up a local PM-Dev-Reviewer development workflow for a project: CLAUDE.md, workflow doc, commands, and selectable modules (autonomous review loop, commit rhythm, board, hooks, comment audit, design review, instruction doc review). Also holds a brainstorming skill that finds and confirms intent before building.
 
 ## Skills
 
 | Skill | Use when |
 |---|---|
+| `/workflow:brainstorming` | Use when a request to build, design, or change something leaves open what the user wants or why. Finds the intent and gets it approved before implementation. |
 | `/workflow:setup` | Use when initializing a new local project (no CI, no remote MR) with the PM-Dev-Reviewer workflow - CLAUDE.md, docs/workflow.md, commands, and selectable modules (autonomous review loop, commit rhythm, board, progress watch, /just, gate script, hooks, discipline doc, comment audit, design-review gate, instruction doc review). Also use to re-apply or update the workflow in an existing project. Not for GitLab/GitHub MR-based CI workflows. |
 
 ## Hooks the setup can install
@@ -58,3 +59,5 @@ The skill and everything it generates are written in English. The generated `CLA
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+`skills/brainstorming` is adapted from [superpowers](https://github.com/obra/superpowers) by Jesse Vincent (MIT, see [its licence](skills/brainstorming/LICENSE-superpowers)).
